@@ -90,11 +90,11 @@ This backend project was created as part of the **CodeAlpha Internship** to simu
 ## ⚙️ Setup Instructions
 ## Clone the Repository
 
-git clone https://github.com/raghuram-007/Restaurant-Management-System.git
+git clone https://github.com/raghuram-007/CodeAlpha_Restaurant-Management-System.git
 
 ## 2️⃣ Navigate into the project directory
 
-cd   cd <repo-folder>
+cd  <repo-folder>
 
 
 ## 3️⃣ Create and activate a virtual environment
